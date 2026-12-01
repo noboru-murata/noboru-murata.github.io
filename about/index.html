@@ -164,7 +164,7 @@ brew install hugo Hugo theme coder Link to heading [ Hugo coder ] is a minimalis
             </li>
           
             <li class="navigation-item">
-              <a class="navigation-link " href="/about/">about</a>
+              <a class="navigation-link " href="/about/">About</a>
             </li>
           
         
@@ -242,11 +242,13 @@ default setups are used without any modification.</p>
 <blockquote>
 <p>[ <a href="https://ox-hugo.scripter.co"  class="external-link" target="_blank" rel="noopener">ox-hugo</a> ]
 is an Org exporter backend that exports Org to
-Hugo-compatible Markdown (Blackfriday) and also generates the
+Hugo-compatible Markdown and also generates the
 front-matter (in TOML or YAML format).</p>
 </blockquote>
-<p>If use-package is installed, just add the below to the config.</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-elisp" data-lang="elisp"><span class="line"><span class="cl"><span class="p">(</span><span class="nb">use-package</span> <span class="nv">ox-hugo</span> <span class="nb">:after</span> <span class="nv">ox</span><span class="p">)</span>
+<p>If leaf or use-package is installed, just add the below to the config.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-elisp" data-lang="elisp"><span class="line"><span class="cl"><span class="p">(</span><span class="nv">leaf</span> <span class="nv">ox-hugo</span> <span class="nb">:after</span> <span class="nv">ox</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="c1">;; or</span>
+</span></span><span class="line"><span class="cl"><span class="p">(</span><span class="nb">use-package</span> <span class="nv">ox-hugo</span> <span class="nb">:after</span> <span class="nv">ox</span><span class="p">)</span>
 </span></span></code></pre></div><p>Then, all the MD files are maintained in one org file for Emacs
 and exported with <code>C-c C-e H A</code>.</p>
 
